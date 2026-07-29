@@ -1,0 +1,12 @@
+ENCARTFY — VERSÃO FINAL
+
+Atualizações concluídas:
+- Nova imagem do banco de imagens
+- Nova imagem da seção de gabaritos
+- Seis imagens finais da galeria substituídas
+- Estrutura visual da página mantida
+- Formulário com Nome, E-mail e Telefone
+- WhatsApp: 55 89 99441-4670
+- Sem seção de vídeo por enquanto
+
+O arquivo index.html é autônomo e já contém as imagens incorporadas.
